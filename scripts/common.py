@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooabreath.wooahouse.com"
 SITE = "우아호흡"
 ICON = "🌬️"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값
+NAVER_TOKEN = "95f386768a7b3bf9ca921990c174eb5bfaaf7f6e"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("호흡 타이머", "/"), ("호흡법", "/technique/"), ("목적별", "/purpose/"), ("이용 안내", "/guide/")]
